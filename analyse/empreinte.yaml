@@ -1,0 +1,19 @@
+# Empreinte d'Orvane — estimations à partir des hypothèses de cadre/CADRE.md (fictives, ordres de grandeur).
+# Chaque valeur porte son calcul. Périmètre : les serveurs et le transfert des pages ; les terminaux des
+# clients et les réseaux ne sont pas estimés.
+
+serveurs:
+  energie_kwh_an: 25754.4        # 6 serveurs × 0,350 kW × 8 760 h × PUE 1,4
+  usage_kgco2e_an: 1339.2        # 25 754,4 kWh × 0,052 kgCO2e/kWh
+  fabrication_kgco2e_an: 1950.0  # 6 × 1 300 kgCO2e / 4 ans
+  total_kgco2e_an: 3289.2        # 1 339,2 + 1 950,0
+  part_fabrication: 0.593        # 1 950,0 / 3 289,2
+
+allongement:
+  duree_vie_ans: 6
+  total_kgco2e_an: 2639.2        # 1 339,2 + 6 × 1 300 / 6 = 1 339,2 + 1 300,0
+  gain_pct: 19.8                 # (3 289,2 − 2 639,2) / 3 289,2 = 650 / 3 289,2
+
+transfert:                       # premières visites sans cache : c'est un majorant
+  avant_go_mois: 9535.7          # (300 000 × 22 083 + 80 000 × 2 455 + 900 000 × 3 016) Ko / 10^6
+  apres_go_mois: 67.4            # (300 000 × 145,9 + 80 000 × 23,7 + 900 000 × 24,2) Ko / 10^6, nos pages mesurées le 11/12/2026

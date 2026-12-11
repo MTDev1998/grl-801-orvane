@@ -1,0 +1,21 @@
+# Intégration continue : le site est servi par la chaîne elle-même (nginx du dépôt), puis mesuré.
+# Une demande de fusion qui ferait regrossir une page au-delà du budget est bloquée.
+name: sobriete
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  budget:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Construire l'image des outils
+        run: docker compose build outils
+      - name: Démarrer le site avec la configuration du dépôt
+        run: docker compose up -d web
+      - name: Budget de poids (500 Ko, 20 requêtes, 800 éléments, 100 Ko de JavaScript)
+        run: docker compose run --rm outils python outils/budget.py
+      - name: Vérificateur du projet (0 écart attendu)
+        run: python3 verifier_grl.py

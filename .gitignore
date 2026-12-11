@@ -1,0 +1,5 @@
+# Fichiers lourds d'origine, régénérés par outils/preparer.py (le vérificateur le lance). Le site allégé ne les utilise pas.
+site/img/*.png
+site/fonts/
+site/js/vendor.js
+__pycache__/

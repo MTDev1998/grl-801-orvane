@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tableau de bord — Orvane</title>
+<meta name="description" content="Tableau de bord Orvane : factures du mois, devis en attente et chiffre d’affaires.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../css/style.css">
+</head><body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="bandeau"><a class="marque" href="../index.html">Orvane</a>
+<nav aria-label="Navigation principale"><ul><li><a href="../index.html">Accueil</a></li><li><a href="../fonctions.html">Fonctions</a></li><li><a href="../tarifs.html">Tarifs</a></li><li><a href="../app/tableau.html" aria-current="page">Tableau de bord</a></li></ul></nav></header>
+<main id="contenu">
+<h1>Tableau de bord</h1>
+<section id="indicateurs" aria-label="Indicateurs du mois"><div class="kpi"><span>Factures du mois</span><strong id="k-factures">…</strong></div>
+<div class="kpi"><span>Devis en attente</span><strong id="k-devis">…</strong></div>
+<div class="kpi"><span>Chiffre d’affaires</span><strong id="k-ca">…</strong></div>
+<p class="maj"><span id="etat" role="status">Chargement des indicateurs…</span> <button id="actualiser" type="button">Actualiser</button></p>
+<noscript><p>Les indicateurs s’affichent avec JavaScript. Activez-le, ou rechargez la page.</p></noscript>
+<img src="../img/graphique.webp" alt="Graphique du chiffre d’affaires mensuel" width="800" height="500" decoding="async"></section>
+</main>
+<footer><p>Orvane — logiciel de gestion pour artisans et PME (entreprise fictive). <a href="../ecoconception.html">Déclaration d’écoconception</a></p></footer>
+<script src="../js/tableau.js" defer></script>
+</body></html>

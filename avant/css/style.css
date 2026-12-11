@@ -1,0 +1,9 @@
+@font-face { font-family: Orvane; src: url(../fonts/orvane-regular.woff2) format("woff2"); font-weight: 400; }
+@font-face { font-family: Orvane; src: url(../fonts/orvane-bold.woff2) format("woff2"); font-weight: 700; }
+@font-face { font-family: Orvane; src: url(../fonts/orvane-italic.woff2) format("woff2"); font-style: italic; }
+@font-face { font-family: Orvane; src: url(../fonts/orvane-light.woff2) format("woff2"); font-weight: 300; }
+body { font-family: Orvane, sans-serif; margin: 0; color: #1d2433; }
+header img, .diapo img { width: 100%; height: auto; }
+.menu-tablette, .menu-mobile, .comparatif-mobile { display: none; }
+figure img { border-radius: 50%; }
+.kpi { display: inline-block; padding: 1rem; }
