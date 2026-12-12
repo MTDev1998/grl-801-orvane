@@ -150,8 +150,8 @@ HTTPS et HTTP/2, tableau de bord sans JavaScript, politique de données, indicat
 
 **Budget en intégration continue.** `outils/budget.py` échoue (code de sortie 1) si une page dépasse 500 Ko, 20 requêtes,
 800 éléments, 100 Ko de JavaScript, ou charge un tiers. Il passe sur nos cinq pages et échoue sur les trois pages d'origine.
-L'étape est décrite dans `.github/workflows/sobriete.yml` : elle sert le site avec le nginx du dépôt, puis mesure. Elle n'a
-pas encore tourné sur une forge.
+L'étape est décrite dans `.github/workflows/sobriete.yml` : elle sert le site avec le nginx du dépôt, puis mesure. Elle tourne sur GitHub Actions
+(dépôt `MTDev1998/grl-801-orvane`) : la première exécution, le 12 décembre 2026, a réussi, budget et vérificateur compris.
 
 **Effet rebond.** Un tableau de bord plus rapide sera ouvert plus souvent. Nous suivons donc le transfert mensuel total et le
 nombre de requêtes vers `/api/stats`, pas seulement le poids par page. La marge sous le budget (146 Ko pour 500) n'est pas à
@@ -165,7 +165,7 @@ dépenser : toute fonction qui l'entame doit être justifiée.
 Au lieu de « logiciel neutre en carbone », que nous ne pouvons pas démontrer : « Nous avons réduit de 99 % les données
 transférées par nos pages. Nous ne compensons pas nos émissions et ne nous disons pas neutres en carbone. »
 
-**Prochaines étapes.** Faire tourner le budget sur la forge ; tester sur des téléphones réels ; afficher les indicateurs sans
+**Prochaines étapes.** Tester sur des téléphones réels ; afficher les indicateurs sans
 script ; HTTPS et empreinte dans les noms de fichiers ; discussion avec l'hébergeur sur la durée de vie.
 
 **Usage d'une IA générative.** Nous avons utilisé un assistant d'IA générative (Claude) pour écrire les pages, les scripts et
