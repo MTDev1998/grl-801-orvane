@@ -35,8 +35,12 @@ processeur ralenti 4 fois, une seule exécution par page.
 | Tableau de bord | 15,3 s | 1,1 s | 62 | 100 | 92 | 100 |
 
 **Limites des outils.**
-- L'indice du kit est un indice simplifié inspiré d'EcoIndex, pas l'EcoIndex officiel. Nous n'avons pas mesuré l'EcoIndex
-  officiel : il reste à faire avec l'extension GreenIT-Analysis.
+- L'indice du kit est un indice simplifié inspiré d'EcoIndex, pas l'EcoIndex officiel. Nous avons donc aussi calculé
+  l'EcoIndex avec la formule officielle (le fichier `ecoIndex.js` de l'extension GreenIT-Analysis), sur des mesures prises dans
+  Microsoft Edge le 14 décembre 2026 : accueil 36,7 (E) → 91,4 (A) ; tarifs 39,3 (E) → 84,5 (A) ; tableau de bord 41,6 (D) →
+  94,7 (A). L'écart le plus fort avec l'indice du kit est sur les tarifs (84,5 contre 91,3) : la formule officielle classe
+  les 304 éléments du comparatif par rapport à un échantillon de pages réelles, alors que le kit les rapporte à un plafond
+  de 2 000. Nous n'avons pas utilisé l'interface de l'extension elle-même, seulement son code de calcul.
 - L'indice ne voit ni le travail du processeur, ni le rafraîchissement automatique, ni un parcours complet. Nous suivons donc
   en plus le nombre de requêtes par heure d'onglet ouvert (1 800 avant, 60 au plus après) et le poids du JavaScript.
 - Lighthouse simule le réseau et le téléphone. Ce n'est pas un essai sur un téléphone ancien réel, et une seule exécution ne
