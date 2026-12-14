@@ -15,6 +15,8 @@ Lisez `cadre/CADRE.md` puis `exigences/EXIGENCES.md`. Vous modifiez `site/`, `ng
 
 ## Notre travail (MOUSSAOUI Tarek, OUDJANE Aldjia)
 
+Dépôt : https://github.com/MTDev1998/grl-801-orvane — intégration continue : https://github.com/MTDev1998/grl-801-orvane/actions
+
 | Où | Quoi |
 |---|---|
 | `site/` | Les pages allégées. Deux pages ajoutées : `fonctions.html` (le détail des fonctions, sorti du menu) et `ecoconception.html` (la déclaration d'écoconception). |
